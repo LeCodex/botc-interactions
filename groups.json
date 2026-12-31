@@ -144,7 +144,7 @@
     {
         "name": "Explains night deaths",
         "recommended": false,
-        "multiple": true,
+        "multiple": false,
         "not_only_good": true,
         "characters": [
             "Atheist",

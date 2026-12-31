@@ -2244,7 +2244,7 @@
             "warning": "This role can make executions survivable"
         },
         "Philosopher": {
-            "warning": "Cannibal can gain an ability through the Philo ability"
+            "warning": "Depending on the ST, Cannibal can gain an ability through the Philo ability, even after losing the Philo ability"
         },
         "Pixie": {
             "warning": "Cannibal can gain an ability through the Pixie ability. Can cause an ability to be copied twice"
@@ -6340,7 +6340,7 @@
         },
         "Legion": {
             "good": "Potential misinfo helps Legion not have to coordinate as much",
-            "warning": "Hard to bluff because ST controls the kills"
+            "warning": "Doesn't do much because ST controls the kills and Legion doesn't care about droison until there's only one left"
         },
         "Lleech": {
             "warning": "Droisoned Lleech is a rules nightmare"
@@ -9811,7 +9811,8 @@
             "warning": "Varying amount of night deaths makes Pit-Hag Demon changes harder to track"
         },
         "Poisoner": {
-            "good": "Droison can throw shade on the Princess"
+            "good": "Droison can throw shade on the Princess",
+            "warning": "This role can poison the first execution's nominator to guarantee a Princess doesn't do anything"
         },
         "Psychopath": {
             "good": "Princess can nominate the Psychopath killed player"
@@ -9864,6 +9865,10 @@
         "Po": {
             "good": "Po can charge to fake a Princess",
             "warning": "Po can just charge during a Princess night"
+        },
+        "Pukka": {
+            "good": "Droison can throw shade on the Princess",
+            "warning": "This role can poison the first execution's nominator to guarantee a Princess doesn't do anything"
         },
         "Riot": {
             "conflict": "Princess is useless with Riot"
@@ -17299,7 +17304,7 @@
             "warning": "Non-neighbors of the fiddlers will know they can't be the Marionette without extra reasons"
         },
         "Revolutionary": {
-            "conflict": "Marionette in the pair prevents the Revolutionary from being used an accessibility tool"
+            "conflict": "Marionette in the pair prevents the Revolutionary from being used as an accessibility tool"
         },
         "Spirit of Ivory": {
             "info": "Less likely to have an evil majority if one of the evil players believes they are good"
